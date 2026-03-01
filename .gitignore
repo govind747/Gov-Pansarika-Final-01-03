@@ -1,0 +1,34 @@
+# This is a comment - blank lines and lines starting with '#' are ignored
+
+# Ignore all files ending with .log in any directory
+*.log
+
+# Ignore all files with the .tmp extension
+*.tmp
+
+# Ignore the entire 'temp' directory
+temp/
+
+# Ignore the 'node_modules' directory often used for dependencies
+node_modules/
+
+# Ignore the 'build' and 'dist' directories
+build/
+dist/
+
+# Ignore specific OS-generated files (common for macOS)
+.DS_Store
+
+# Ignore environment variable files, which may contain sensitive data
+.env
+
+# Use a specific template from GitHub's collection
+# For language-specific templates, visit the GitHub gitignore repository
+# Example: Python specific files (bytecode, virtual envs, etc.)
+__pycache__/
+*.pyc
+.venv/
+
+# Negation: track a specific file even if a pattern above would ignore it
+# In this example, 'important.log' will be tracked
+!important.log
